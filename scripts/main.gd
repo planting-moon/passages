@@ -358,10 +358,10 @@ func build_extra_levels() -> void:
 			"floor": palette["floor"],
 			"ceiling": palette["ceiling"],
 		})
-	# Hallway XV brings the mirrors back in a much larger maze.
-	LEVELS[14]["mirror"] = true
-	LEVELS[14]["mirror_guides"] = true
+	# Every hallway is mirrored.
 	for i in range(LEVELS.size()):
+		LEVELS[i]["mirror"] = true
+		LEVELS[i]["mirror_guides"] = true
 		LEVELS[i]["title"] = "Hallway " + to_roman(i + 1)
 
 func to_roman(value: int) -> String:
